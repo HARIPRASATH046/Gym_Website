@@ -94,7 +94,3 @@ Feel free to reach out with questions or feedback!
 ## ⭐️ Show your support
 
 If you like this project, give it a ⭐ on GitHub and consider sharing it!
-
-```
-
-
